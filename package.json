@@ -1,0 +1,15 @@
+{
+  "name": "playwright-api-testing",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:api": "playwright test",
+    "test:ui": "playwright test tests/api/RSLoginPage.spec.js",
+    "test:smoke": "playwright test --grep @smoke"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "dotenv": "^18.0.10"
+  }
+}
